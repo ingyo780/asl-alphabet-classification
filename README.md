@@ -16,7 +16,6 @@ Classifying static American Sign Language (ASL) alphabet hand gestures (26 lette
 | Seongmin Choi | Model experiments, presentation script and delivery |
 | Ingyo Yu ([@ingyo780](https://github.com/ingyo780)) | Topic proposal and problem framing, data curation, presentation slides |
 
-<!-- 팀원 이름의 영문 표기와 공개 동의를 확인한 뒤 올리세요. -->
 
 
 ## Motivation
@@ -60,7 +59,7 @@ The last notebook cell takes up to 10 images, predicts a letter for each, and jo
 
 ## Notebook structure
 
-`asl_vit_classification.ipynb` (Google Colab):
+`DL_프로젝트_4조.ipynb` (Google Colab):
 
 1. Install packages and mount Google Drive
 2. Training pipeline (`Trainer`, F1-based model selection)
